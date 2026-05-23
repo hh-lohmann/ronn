@@ -24,14 +24,14 @@ The `*.ronn` files found in the [`man/`][1] directory show off a wide range of
 ronn capabilities:
 
   * [ronn(1)](https://rtomayko.github.io/ronn/ronn.1) command -
-    [source file](https://github.com/rtomayko/ronn/blob/master/man/ronn.1.ronn),
-    [roff output](https://github.com/rtomayko/ronn/blob/master/man/ronn.1)
+    [source file](https://github.com/hh-lohmann/ronn/blob/master/man/ronn.1.ronn),
+    [roff output](https://github.com/hh-lohmann/ronn/blob/master/man/ronn.1)
 
   * [ronn-format(7)](https://rtomayko.github.io/ronn/ronn-format.7) -
-    [source file](https://github.com/rtomayko/ronn/blob/master/man/ronn-format.7.ronn),
-    [roff output](https://github.com/rtomayko/ronn/blob/master/man/ronn-format.7)
+    [source file](https://github.com/hh-lohmann/ronn/blob/master/man/ronn-format.7.ronn),
+    [roff output](https://github.com/hh-lohmann/ronn/blob/master/man/ronn-format.7)
 
-[1]: https://github.com/rtomayko/ronn/tree/master/man
+[1]: https://github.com/hh-lohmann/ronn/tree/master/man
 
 As an alternative, you might want to check out [pandoc](https://johnmacfarlane.net/pandoc/) which can also convert markdown into roff manual pages.
 

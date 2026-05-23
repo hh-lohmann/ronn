@@ -120,7 +120,7 @@ ARGV.options do |argv|
     else
       printf "Ronn v%s (%s)\n", Ronn::VERSION, Ronn::REV
     end
-    printf "https://github.com/rtomayko/ronn/tree/%s\n", Ronn.revision
+    printf "https://github.com/hh-lohmann/ronn/tree/%s\n", Ronn.revision
     exit 0
   end
   argv.on_tail("--help") { usage ; exit 0 }

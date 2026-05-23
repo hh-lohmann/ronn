@@ -31,7 +31,7 @@ module Ronn
 
     def title_heading(name, section, tagline, manual, version, date)
       comment "generated with Ronn/v#{Ronn.version}"
-      comment "https://github.com/rtomayko/ronn/tree/#{Ronn.revision}"
+      comment "https://github.com/hh-lohmann/ronn/tree/#{Ronn.revision}"
       return if name.nil?
       macro "TH", %["#{escape(name.upcase)}" "#{section}" "#{date.strftime('%B %Y')}" "#{version}" "#{manual}"]
     end
