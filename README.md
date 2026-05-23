@@ -1,5 +1,17 @@
 # Ronn
 
+
+----------------
+
+**This is a fork of [rtomayko's Ronn](https://github.com/rtomayko/ronn) to keep its widely inspirational concept for creating manuals available.**
+
+There's no intention here to maintain the original implementation that, stemming from the pre-Node area, was done in Ruby, or to port it to a more popular runtime, the goal is to provide a reference for other existing solutions standing on the shoulders of Ronn.
+
+A major reason for this fork are links in or to the original that are not working any longer, mainly due to GitHub's chance to `github.io` instead of `github.com` for GitHub Pages.
+
+----------------
+
+
 Ronn builds manuals. It converts simple, human readable textfiles to roff for
 terminal display, and also to HTML for the web.
 
