@@ -9,7 +9,7 @@
 #/ Mode options alter the default behavior of generating files:
 #/       --pipe                write to standard output instead of generating files
 #/   -m, --man                 show manual like with man(1)
-#/   -S, --server              serve <file>s at http://localhost:1207/
+#/   -S, --server              serve <file>s at https://localhost:1207/
 #/
 #/ Format options control which files / formats are generated:
 #/   -r, --roff                generate roff output
@@ -120,7 +120,7 @@ ARGV.options do |argv|
     else
       printf "Ronn v%s (%s)\n", Ronn::VERSION, Ronn::REV
     end
-    printf "http://github.com/rtomayko/ronn/tree/%s\n", Ronn.revision
+    printf "https://github.com/rtomayko/ronn/tree/%s\n", Ronn.revision
     exit 0
   end
   argv.on_tail("--help") { usage ; exit 0 }

@@ -40,7 +40,7 @@ class IndexTest < Test::Unit::TestCase
 
     ref = index.references[2]
     assert_equal 'grep(1)', ref.name
-    assert_equal 'http://man.cx/grep(1)', ref.url
+    assert_equal 'https://man.cx/grep(1)', ref.url
     assert ref.manual?
     assert ref.remote?
     assert !ref.ronn?

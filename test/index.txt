@@ -5,4 +5,4 @@ basic_document(7)             basic_document.ronn
 definition_list_syntax(5)     definition_list_syntax.ronn
 
 # see also
-grep(1)                       http://man.cx/grep(1)
+grep(1)                       https://man.cx/grep(1)

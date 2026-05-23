@@ -16,8 +16,8 @@ This is a paragraph, which is text surrounded by whitespace.
 Paragraphs can be on one line (or many), and can drone on for
 hours.
 
-[Reference style links][1] and [inline links](http://example.com)
-[1]: http://example.com "Title is optional"
+[Reference style links][1] and [inline links](https://example.com)
+[1]: https://example.com "Title is optional"
 
 Inline markup like _italics_,  **bold**, and `code()`.
 
@@ -47,8 +47,8 @@ Inline markup like _italics_,  **bold**, and `code()`.
 document should be publishable as-is, as plain text, without looking
 like it's been marked up with tags or formatting instructions. While
 Markdown's syntax has been influenced by several existing text-to-HTML
-filters -- including <a href="http://docutils.sourceforge.net/mirror/setext.html">Setext</a>, <a href="http://www.aaronsw.com/2002/atx/">atx</a>, <a href="http://textism.com/tools/textile/">Textile</a>, <a href="http://docutils.sourceforge.net/rst.html">reStructuredText</a>,
-<a href="http://www.triptico.com/software/grutatxt.html">Grutatext</a>, and <a href="http://ettext.taint.org/doc/">EtText</a> -- the single biggest source of
+filters -- including <a href="https://docutils.sourceforge.net/mirror/setext.html">Setext</a>, <a href="https://www.aaronsw.com/2002/atx/">atx</a>, <a href="https://textism.com/tools/textile/">Textile</a>, <a href="https://docutils.sourceforge.net/rst.html">reStructuredText</a>,
+<a href="https://www.triptico.com/software/grutatxt.html">Grutatext</a>, and <a href="https://ettext.taint.org/doc/">EtText</a> -- the single biggest source of
 inspiration for Markdown's syntax is the format of plain text email.</p>
 
 <p>To this end, Markdown's syntax is comprised entirely of punctuation
@@ -121,12 +121,12 @@ characters, you must escape them as entities, e.g. <code>&amp;lt;</code>, and
 write about 'AT&amp;T', you need to write '<code>AT&amp;amp;T</code>'. You even need to
 escape ampersands within URLs. Thus, if you want to link to:</p>
 
-<pre><code>http://images.google.com/images?num=30&amp;q=larry+bird
+<pre><code>https://images.google.com/images?num=30&amp;q=larry+bird
 </code></pre>
 
 <p>you need to encode the URL as:</p>
 
-<pre><code>http://images.google.com/images?num=30&amp;amp;q=larry+bird
+<pre><code>https://images.google.com/images?num=30&amp;amp;q=larry+bird
 </code></pre>
 
 <p>in your anchor tag <code>href</code> attribute. Needless to say, this is easy to
@@ -196,7 +196,7 @@ work best -- and look better -- when you format them with hard breaks.</p>
 
 <h3 id="Headers">Headers</h3>
 
-<p>Markdown supports two styles of headers, <a href="http://docutils.sourceforge.net/mirror/setext.html">Setext</a> and <a href="http://www.aaronsw.com/2002/atx/">atx</a>.</p>
+<p>Markdown supports two styles of headers, <a href="https://docutils.sourceforge.net/mirror/setext.html">Setext</a> and <a href="https://www.aaronsw.com/2002/atx/">atx</a>.</p>
 
 <p>Setext-style headers are "underlined" using equal signs (for first-level
 headers) and dashes (for second-level headers). For example:</p>
@@ -562,17 +562,17 @@ after the link text's closing square bracket. Inside the parentheses,
 put the URL where you want the link to point, along with an <em>optional</em>
 title for the link, surrounded in quotes. For example:</p>
 
-<pre><code>This is [an example](http://example.com/ "Title") inline link.
+<pre><code>This is [an example](https://example.com/ "Title") inline link.
 
-[This link](http://example.net/) has no title attribute.
+[This link](https://example.net/) has no title attribute.
 </code></pre>
 
 <p>Will produce:</p>
 
-<pre><code>&lt;p&gt;This is &lt;a href="http://example.com/" title="Title"&gt;
+<pre><code>&lt;p&gt;This is &lt;a href="https://example.com/" title="Title"&gt;
 an example&lt;/a&gt; inline link.&lt;/p&gt;
 
-&lt;p&gt;&lt;a href="http://example.net/"&gt;This link&lt;/a&gt; has no
+&lt;p&gt;&lt;a href="https://example.net/"&gt;This link&lt;/a&gt; has no
 title attribute.&lt;/p&gt;
 </code></pre>
 
@@ -596,7 +596,7 @@ which you place a label of your choosing to identify the link:</p>
 <p>Then, anywhere in the document, you define your link label like this,
 on a line by itself:</p>
 
-<pre><code>[id]: http://example.com/  "Optional Title Here"
+<pre><code>[id]: https://example.com/  "Optional Title Here"
 </code></pre>
 
 <p>That is:</p>
@@ -614,9 +614,9 @@ in double or single quotes, or enclosed in parentheses.</li>
 
 <p>The following three link definitions are equivalent:</p>
 
-<pre><code>[foo]: http://example.com/  "Optional Title Here"
-[foo]: http://example.com/  'Optional Title Here'
-[foo]: http://example.com/  (Optional Title Here)
+<pre><code>[foo]: https://example.com/  "Optional Title Here"
+[foo]: https://example.com/  'Optional Title Here'
+[foo]: https://example.com/  (Optional Title Here)
 </code></pre>
 
 <p><strong>Note:</strong> There is a known bug in Markdown.pl 1.0.1 which prevents
@@ -624,13 +624,13 @@ single quotes from being used to delimit link titles.</p>
 
 <p>The link URL may, optionally, be surrounded by angle brackets:</p>
 
-<pre><code>[id]: &lt;http://example.com/&gt;  "Optional Title Here"
+<pre><code>[id]: &lt;https://example.com/&gt;  "Optional Title Here"
 </code></pre>
 
 <p>You can put the title attribute on the next line and use extra spaces
 or tabs for padding, which tends to look better with longer URLs:</p>
 
-<pre><code>[id]: http://example.com/longish/path/to/resource/here
+<pre><code>[id]: https://example.com/longish/path/to/resource/here
     "Optional Title Here"
 </code></pre>
 
@@ -657,7 +657,7 @@ Just use an empty set of square brackets -- e.g., to link the word
 
 <p>And then define the link:</p>
 
-<pre><code>[Google]: http://google.com/
+<pre><code>[Google]: https://google.com/
 </code></pre>
 
 <p>Because link names may contain spaces, this shortcut even works for
@@ -668,7 +668,7 @@ multiple words in the link text:</p>
 
 <p>And then define the link:</p>
 
-<pre><code>[Daring Fireball]: http://daringfireball.net/
+<pre><code>[Daring Fireball]: https://daringfireball.net/
 </code></pre>
 
 <p>Link definitions can be placed anywhere in your Markdown document. I
@@ -681,9 +681,9 @@ document, sort of like footnotes.</p>
 <pre><code>I get 10 times more traffic from [Google] [1] than from
 [Yahoo] [2] or [MSN] [3].
 
-  [1]: http://google.com/        "Google"
-  [2]: http://search.yahoo.com/  "Yahoo Search"
-  [3]: http://search.msn.com/    "MSN Search"
+  [1]: https://google.com/        "Google"
+  [2]: https://search.yahoo.com/  "Yahoo Search"
+  [3]: https://search.msn.com/    "MSN Search"
 </code></pre>
 
 <p>Using the implicit link name shortcut, you could instead write:</p>
@@ -691,25 +691,25 @@ document, sort of like footnotes.</p>
 <pre><code>I get 10 times more traffic from [Google][] than from
 [Yahoo][] or [MSN][].
 
-  [google]: http://google.com/        "Google"
-  [yahoo]:  http://search.yahoo.com/  "Yahoo Search"
-  [msn]:    http://search.msn.com/    "MSN Search"
+  [google]: https://google.com/        "Google"
+  [yahoo]:  https://search.yahoo.com/  "Yahoo Search"
+  [msn]:    https://search.msn.com/    "MSN Search"
 </code></pre>
 
 <p>Both of the above examples will produce the following HTML output:</p>
 
-<pre><code>&lt;p&gt;I get 10 times more traffic from &lt;a href="http://google.com/"
+<pre><code>&lt;p&gt;I get 10 times more traffic from &lt;a href="https://google.com/"
 title="Google"&gt;Google&lt;/a&gt; than from
-&lt;a href="http://search.yahoo.com/" title="Yahoo Search"&gt;Yahoo&lt;/a&gt;
-or &lt;a href="http://search.msn.com/" title="MSN Search"&gt;MSN&lt;/a&gt;.&lt;/p&gt;
+&lt;a href="https://search.yahoo.com/" title="Yahoo Search"&gt;Yahoo&lt;/a&gt;
+or &lt;a href="https://search.msn.com/" title="MSN Search"&gt;MSN&lt;/a&gt;.&lt;/p&gt;
 </code></pre>
 
 <p>For comparison, here is the same paragraph written using
 Markdown's inline link style:</p>
 
-<pre><code>I get 10 times more traffic from [Google](http://google.com/ "Google")
-than from [Yahoo](http://search.yahoo.com/ "Yahoo Search") or
-[MSN](http://search.msn.com/ "MSN Search").
+<pre><code>I get 10 times more traffic from [Google](https://google.com/ "Google")
+than from [Yahoo](https://search.yahoo.com/ "Yahoo Search") or
+[MSN](https://search.msn.com/ "MSN Search").
 </code></pre>
 
 <p>The point of reference-style links is not that they're easier to
@@ -883,12 +883,12 @@ use regular HTML <code>&lt;img&gt;</code> tags.</p>
 
 <p>Markdown supports a shortcut style for creating "automatic" links for URLs and email addresses: simply surround the URL or email address with angle brackets. What this means is that if you want to show the actual text of a URL or email address, and also have it be a clickable link, you can do this:</p>
 
-<pre><code>&lt;http://example.com/&gt;
+<pre><code>&lt;https://example.com/&gt;
 </code></pre>
 
 <p>Markdown will turn this into:</p>
 
-<pre><code>&lt;a href="http://example.com/"&gt;http://example.com/&lt;/a&gt;
+<pre><code>&lt;a href="https://example.com/"&gt;https://example.com/&lt;/a&gt;
 </code></pre>
 
 <p>Automatic links for email addresses work similarly, except that
@@ -946,12 +946,12 @@ _   underscore
 <p>Markdown was created by John Gruber.</p>
 
 <p>Manual page by Ryan Tomayko. It's pretty much a direct copy of the
-<a href="http://daringfireball.net/projects/markdown/syntax">Markdown Syntax Reference</a>,
+<a href="https://daringfireball.net/projects/markdown/syntax">Markdown Syntax Reference</a>,
 also by John Gruber.</p>
 
 <h2 id="SEE-ALSO">SEE ALSO</h2>
 
 <p><span class="man-ref">ronn<span class="s">(5)</span></span><br />
-<a href="http://daringfireball.net/projects/markdown/" data-bare-link="true">http://daringfireball.net/projects/markdown/</a></p>
+<a href="https://daringfireball.net/projects/markdown/" data-bare-link="true">https://daringfireball.net/projects/markdown/</a></p>
 
 </div>

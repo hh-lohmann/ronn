@@ -138,7 +138,7 @@ module Ronn
   # An individual index reference. A reference can point to one of a few types
   # of locations:
   #
-  #   - URLs: "http://man.cx/crontab(5)"
+  #   - URLs: "https://man.cx/crontab(5)"
   #   - Relative paths to ronn manuals: "crontab.5.ronn"
   #
   # The #url method should be used to obtain the href value for HTML.

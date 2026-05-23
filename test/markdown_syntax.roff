@@ -17,8 +17,8 @@ This is a paragraph, which is text surrounded by whitespace\.
 Paragraphs can be on one line (or many), and can drone on for
 hours\.
 
-[Reference style links][1] and [inline links](http://example\.com)
-[1]: http://example\.com "Title is optional"
+[Reference style links][1] and [inline links](https://example\.com)
+[1]: https://example\.com "Title is optional"
 
 Inline markup like _italics_,  **bold**, and `code()`\.
 
@@ -45,7 +45,7 @@ Inline markup like _italics_,  **bold**, and `code()`\.
 Markdown is intended to be as easy\-to\-read and easy\-to\-write as is feasible\.
 .
 .P
-Readability, however, is emphasized above all else\. A Markdown\-formatted document should be publishable as\-is, as plain text, without looking like it\'s been marked up with tags or formatting instructions\. While Markdown\'s syntax has been influenced by several existing text\-to\-HTML filters \-\- including Setext \fIhttp://docutils\.sourceforge\.net/mirror/setext\.html\fR, atx \fIhttp://www\.aaronsw\.com/2002/atx/\fR, Textile \fIhttp://textism\.com/tools/textile/\fR, reStructuredText \fIhttp://docutils\.sourceforge\.net/rst\.html\fR, Grutatext \fIhttp://www\.triptico\.com/software/grutatxt\.html\fR, and EtText \fIhttp://ettext\.taint\.org/doc/\fR \-\- the single biggest source of inspiration for Markdown\'s syntax is the format of plain text email\.
+Readability, however, is emphasized above all else\. A Markdown\-formatted document should be publishable as\-is, as plain text, without looking like it\'s been marked up with tags or formatting instructions\. While Markdown\'s syntax has been influenced by several existing text\-to\-HTML filters \-\- including Setext \fIhttps://docutils\.sourceforge\.net/mirror/setext\.html\fR, atx \fIhttps://www\.aaronsw\.com/2002/atx/\fR, Textile \fIhttps://textism\.com/tools/textile/\fR, reStructuredText \fIhttps://docutils\.sourceforge\.net/rst\.html\fR, Grutatext \fIhttps://www\.triptico\.com/software/grutatxt\.html\fR, and EtText \fIhttps://ettext\.taint\.org/doc/\fR \-\- the single biggest source of inspiration for Markdown\'s syntax is the format of plain text email\.
 .
 .P
 To this end, Markdown\'s syntax is comprised entirely of punctuation characters, which punctuation characters have been carefully chosen so as to look like what they mean\. E\.g\., asterisks around a word actually look like *emphasis*\. Markdown lists look like, well, lists\. Even blockquotes look like quoted passages of text, assuming you\'ve ever used email\.
@@ -102,7 +102,7 @@ Ampersands in particular are bedeviling for web writers\. If you want to write a
 .
 .nf
 
-http://images\.google\.com/images?num=30&q=larry+bird
+https://images\.google\.com/images?num=30&q=larry+bird
 .
 .fi
 .
@@ -115,7 +115,7 @@ you need to encode the URL as:
 .
 .nf
 
-http://images\.google\.com/images?num=30&amp;q=larry+bird
+https://images\.google\.com/images?num=30&amp;q=larry+bird
 .
 .fi
 .
@@ -210,7 +210,7 @@ When you \fIdo\fR want to insert a \fB<br />\fR break tag using Markdown, you en
 Yes, this takes a tad more effort to create a \fB<br />\fR, but a simplistic "every line break is a \fB<br />\fR" rule wouldn\'t work for Markdown\. Markdown\'s email\-style \fIblockquoting\fR and multi\-paragraph \fIlist items\fR work best \-\- and look better \-\- when you format them with hard breaks\.
 .
 .SS "Headers"
-Markdown supports two styles of headers, Setext \fIhttp://docutils\.sourceforge\.net/mirror/setext\.html\fR and atx \fIhttp://www\.aaronsw\.com/2002/atx/\fR\.
+Markdown supports two styles of headers, Setext \fIhttps://docutils\.sourceforge\.net/mirror/setext\.html\fR and atx \fIhttps://www\.aaronsw\.com/2002/atx/\fR\.
 .
 .P
 Setext\-style headers are "underlined" using equal signs (for first\-level headers) and dashes (for second\-level headers)\. For example:
@@ -795,9 +795,9 @@ To create an inline link, use a set of regular parentheses immediately after the
 .
 .nf
 
-This is [an example](http://example\.com/ "Title") inline link\.
+This is [an example](https://example\.com/ "Title") inline link\.
 
-[This link](http://example\.net/) has no title attribute\.
+[This link](https://example\.net/) has no title attribute\.
 .
 .fi
 .
@@ -810,10 +810,10 @@ Will produce:
 .
 .nf
 
-<p>This is <a href="http://example\.com/" title="Title">
+<p>This is <a href="https://example\.com/" title="Title">
 an example</a> inline link\.</p>
 
-<p><a href="http://example\.net/">This link</a> has no
+<p><a href="https://example\.net/">This link</a> has no
 title attribute\.</p>
 .
 .fi
@@ -866,7 +866,7 @@ Then, anywhere in the document, you define your link label like this, on a line 
 .
 .nf
 
-[id]: http://example\.com/  "Optional Title Here"
+[id]: https://example\.com/  "Optional Title Here"
 .
 .fi
 .
@@ -899,9 +899,9 @@ The following three link definitions are equivalent:
 .
 .nf
 
-[foo]: http://example\.com/  "Optional Title Here"
-[foo]: http://example\.com/  \'Optional Title Here\'
-[foo]: http://example\.com/  (Optional Title Here)
+[foo]: https://example\.com/  "Optional Title Here"
+[foo]: https://example\.com/  \'Optional Title Here\'
+[foo]: https://example\.com/  (Optional Title Here)
 .
 .fi
 .
@@ -917,7 +917,7 @@ The link URL may, optionally, be surrounded by angle brackets:
 .
 .nf
 
-[id]: <http://example\.com/>  "Optional Title Here"
+[id]: <https://example\.com/>  "Optional Title Here"
 .
 .fi
 .
@@ -930,7 +930,7 @@ You can put the title attribute on the next line and use extra spaces or tabs fo
 .
 .nf
 
-[id]: http://example\.com/longish/path/to/resource/here
+[id]: https://example\.com/longish/path/to/resource/here
     "Optional Title Here"
 .
 .fi
@@ -977,7 +977,7 @@ And then define the link:
 .
 .nf
 
-[Google]: http://google\.com/
+[Google]: https://google\.com/
 .
 .fi
 .
@@ -1003,7 +1003,7 @@ And then define the link:
 .
 .nf
 
-[Daring Fireball]: http://daringfireball\.net/
+[Daring Fireball]: https://daringfireball\.net/
 .
 .fi
 .
@@ -1022,9 +1022,9 @@ Here\'s an example of reference links in action:
 I get 10 times more traffic from [Google] [1] than from
 [Yahoo] [2] or [MSN] [3]\.
 
-  [1]: http://google\.com/        "Google"
-  [2]: http://search\.yahoo\.com/  "Yahoo Search"
-  [3]: http://search\.msn\.com/    "MSN Search"
+  [1]: https://google\.com/        "Google"
+  [2]: https://search\.yahoo\.com/  "Yahoo Search"
+  [3]: https://search\.msn\.com/    "MSN Search"
 .
 .fi
 .
@@ -1040,9 +1040,9 @@ Using the implicit link name shortcut, you could instead write:
 I get 10 times more traffic from [Google][] than from
 [Yahoo][] or [MSN][]\.
 
-  [google]: http://google\.com/        "Google"
-  [yahoo]:  http://search\.yahoo\.com/  "Yahoo Search"
-  [msn]:    http://search\.msn\.com/    "MSN Search"
+  [google]: https://google\.com/        "Google"
+  [yahoo]:  https://search\.yahoo\.com/  "Yahoo Search"
+  [msn]:    https://search\.msn\.com/    "MSN Search"
 .
 .fi
 .
@@ -1055,10 +1055,10 @@ Both of the above examples will produce the following HTML output:
 .
 .nf
 
-<p>I get 10 times more traffic from <a href="http://google\.com/"
+<p>I get 10 times more traffic from <a href="https://google\.com/"
 title="Google">Google</a> than from
-<a href="http://search\.yahoo\.com/" title="Yahoo Search">Yahoo</a>
-or <a href="http://search\.msn\.com/" title="MSN Search">MSN</a>\.</p>
+<a href="https://search\.yahoo\.com/" title="Yahoo Search">Yahoo</a>
+or <a href="https://search\.msn\.com/" title="MSN Search">MSN</a>\.</p>
 .
 .fi
 .
@@ -1071,9 +1071,9 @@ For comparison, here is the same paragraph written using Markdown\'s inline link
 .
 .nf
 
-I get 10 times more traffic from [Google](http://google\.com/ "Google")
-than from [Yahoo](http://search\.yahoo\.com/ "Yahoo Search") or
-[MSN](http://search\.msn\.com/ "MSN Search")\.
+I get 10 times more traffic from [Google](https://google\.com/ "Google")
+than from [Yahoo](https://search\.yahoo\.com/ "Yahoo Search") or
+[MSN](https://search\.msn\.com/ "MSN Search")\.
 .
 .fi
 .
@@ -1363,7 +1363,7 @@ Markdown supports a shortcut style for creating "automatic" links for URLs and e
 .
 .nf
 
-<http://example\.com/>
+<https://example\.com/>
 .
 .fi
 .
@@ -1376,7 +1376,7 @@ Markdown will turn this into:
 .
 .nf
 
-<a href="http://example\.com/">http://example\.com/</a>
+<a href="https://example\.com/">https://example\.com/</a>
 .
 .fi
 .
@@ -1458,10 +1458,10 @@ _   underscore
 Markdown was created by John Gruber\.
 .
 .P
-Manual page by Ryan Tomayko\. It\'s pretty much a direct copy of the Markdown Syntax Reference \fIhttp://daringfireball\.net/projects/markdown/syntax\fR, also by John Gruber\.
+Manual page by Ryan Tomayko\. It\'s pretty much a direct copy of the Markdown Syntax Reference \fIhttps://daringfireball\.net/projects/markdown/syntax\fR, also by John Gruber\.
 .
 .SH "SEE ALSO"
 ronn(5)
 .
 .br
-\fIhttp://daringfireball\.net/projects/markdown/\fR
+\fIhttps://daringfireball\.net/projects/markdown/\fR

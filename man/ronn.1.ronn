@@ -53,7 +53,7 @@ directly to a man pager.
     environment variable.
 
   * `-S`, `--server`:
-    Don't generate files, start an HTTP server at <http://localhost:1207/> and
+    Don't generate files, start an HTTP server at <https://localhost:1207/> and
     serve dynamically generated HTML for the set of input <file>s. A file named
     *example.2.ronn* is served as */example.2.html*. There's also an index page
     at the root with links to each <file>.
@@ -147,11 +147,11 @@ ignored:
     tango(5)     tango.5.ronn
 
     # external manuals
-    grep(1)      http://man.cx/grep(1)
-    ls(1)        http://man.cx/ls(1)
+    grep(1)      https://man.cx/grep(1)
+    ls(1)        https://man.cx/ls(1)
 
     # other URLs for use with markdown reference links
-    src          http://github.com/
+    src          https://github.com/
 
 The <location> is an absolute or relative URL that usually points at an HTML
 version of manpage. It's possible to define references for things that aren't
@@ -220,7 +220,7 @@ allow targeting all generated elements:
 
 See the [builtin style sources][builtin] for examples.
 
-[builtin]: http://github.com/rtomayko/ronn/tree/master/lib/ronn/template
+[builtin]: https://github.com/rtomayko/ronn/tree/master/lib/ronn/template
           "Builtin Stylesheet .css files"
 
 ## EXAMPLES
@@ -255,11 +255,11 @@ View a ronn file in the same way as man(1) without building a roff file:
 
     $ ronn --man hello.1.ronn
 
-Serve HTML manpages at <http://localhost:1207/> for all `*.ronn` files
+Serve HTML manpages at <https://localhost:1207/> for all `*.ronn` files
 under a `man/` directory:
 
     $ ronn --server man/*.ronn
-    $ open http://localhost:1207/
+    $ open https://localhost:1207/
 
 
 ## ENVIRONMENT
@@ -298,7 +298,7 @@ version of this program would be welcome.
 
 ## COPYRIGHT
 
-Ronn is Copyright (C) 2009 Ryan Tomayko <http://tomayko.com/about>
+Ronn is Copyright (C) 2009 Ryan Tomayko <https://tomayko.com/about>
 
 ## SEE ALSO
 
