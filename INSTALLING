@@ -3,9 +3,9 @@ Ronn is currently distributed mainly as a gem package. Install with rubygems:
     $ gem install ronn
     $ ronn --help
 
-Tarballs available at: <https://github.com/rtomayko/ronn/downloads>
+Tarballs available at: <https://github.com/rtomayko/ronn/tags>
 
-    $ curl -L https://github.com/rtomayko/ronn/downloads/0.6.6 | tar xvzf -
+    $ curl -L https://github.com/rtomayko/ronn/archive/refs/tags/0.7.3.tar.gz | tar xvzf -
     $ cd rtomayko-r*
     $ ruby setup.rb
 
