@@ -7,7 +7,7 @@
 
 There's no intention here to maintain the original implementation that, stemming from the pre-Node area, was done in Ruby, or to port it to a more popular runtime, the goal is to provide a reference for other existing solutions standing on the shoulders of Ronn.
 
-A major reason for this fork are links in or to the original that are not working any longer, mainly due to GitHub's chance to `github.io` instead of `github.com` for GitHub Pages and the general switch from `http://` to `https://` in the internets.
+A major reason for this fork are links in or to the original that are not working any longer, mainly due to GitHub's chance to `github.io` instead of `github.com` for GitHub Pages and the general switch from `http://` to `https://` in the internets. GitHub Pages links lead to rtomayko's original. 
 
 ----------------
 
@@ -23,11 +23,11 @@ detail.
 The `*.ronn` files found in the [`man/`][1] directory show off a wide range of
 ronn capabilities:
 
-  * [ronn(1)](https://rtomayko.github.com/ronn/ronn.1) command -
+  * [ronn(1)](https://rtomayko.github.io/ronn/ronn.1) command -
     [source file](https://github.com/rtomayko/ronn/blob/master/man/ronn.1.ronn),
     [roff output](https://github.com/rtomayko/ronn/blob/master/man/ronn.1)
 
-  * [ronn-format(7)](https://rtomayko.github.com/ronn/ronn-format.7) -
+  * [ronn-format(7)](https://rtomayko.github.io/ronn/ronn-format.7) -
     [source file](https://github.com/rtomayko/ronn/blob/master/man/ronn-format.7.ronn),
     [roff output](https://github.com/rtomayko/ronn/blob/master/man/ronn-format.7)
 
@@ -60,7 +60,7 @@ View roff output with man(1):
 
     $ man man/ronn.5
 
-The [ronn(1)](https://rtomayko.github.com/ronn/ronn.1) manual page includes
+The [ronn(1)](https://rtomayko.github.io/ronn/ronn.1) manual page includes
 comprehensive documentation on `ronn` command line options.
 
 ## Background
